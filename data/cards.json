@@ -1,0 +1,107 @@
+[
+  {
+	"id": "tax_harvest",
+	"speaker": "Royal Treasurer",
+	"text": "The harvest was bountiful, Your Grace. Shall we levy an extra grain tax?",
+	"left": {
+	  "label": "Spare the peasants",
+	  "outcome": "The people of your kingdom haven't heard of this decision. They live as happy as they were, unaware of your benevolence—though the royal coffers feel the absence.",
+	  "effects": { "treasury": -10, "crown": 5 }
+	},
+	"right": {
+	  "label": "Collect the tax",
+	  "outcome": "Tax collectors sweep the granaries before winter. Gold fills the vaults, though grumbling spreads through the taverns.",
+	  "effects": { "treasury": 15, "crown": -15 }
+	}
+  },
+  {
+	"id": "heretic_preacher",
+	"speaker": "High Bishop",
+	"text": "A street prophet claims the sun will die unless we burn the royal library.",
+	"left": {
+	  "label": "Protect the books",
+	  "outcome": "Scholars praise your wisdom, while the clergy mutters that heresy now enjoys royal protection.",
+	  "effects": { "church": -15, "crown": 10 }
+	},
+	"right": {
+	  "label": "Light the pyre",
+	  "outcome": "Centuries of treatises turn to ash. The Bishop beams with holy approval, though your court looks on in horror.",
+	  "effects": { "church": 20, "crown": -15 }
+	}
+  },
+  {
+	"id": "border_mercenaries",
+	"speaker": "Lord Commander",
+	"text": "A company of sellswords offers to guard the northern pass—for a hefty retainer.",
+	"left": {
+	  "label": "Refuse their price",
+	  "outcome": "Our own garrisons stretch thin along the ridge. The captains complain loudly about neglected defenses.",
+	  "effects": { "army": -15, "treasury": 5 }
+	},
+	"right": {
+	  "label": "Hire the company",
+	  "outcome": "Steel reinforces the northern watchtowers overnight, leaving the royal purse noticeably lighter.",
+	  "effects": { "army": 20, "treasury": -15 }
+	}
+  },
+  {
+	"id": "royal_tournament",
+	"speaker": "Master of Revels",
+	"text": "The nobles grow restless. A grand jousting tournament would raise spirits across the realm.",
+	"left": {
+	  "label": "Cancel the games",
+	  "outcome": "You save a fortune in prize gold, and the knights spend the season sulking in their keeps.",
+	  "effects": { "treasury": 10, "army": -10, "crown": -5 }
+	},
+	"right": {
+	  "label": "Host the tourney",
+	  "outcome": "Banners fly and wine flows for seven days. Knights sharpen their lances and commoners cheer your name—at a steep cost.",
+	  "effects": { "treasury": -20, "army": 10, "crown": 15 }
+	}
+  },
+  {
+	"id": "cathedral_tithe",
+	"speaker": "High Bishop",
+	"text": "The Cathedral spire is cracking. The Church requests crown gold to fund the repairs.",
+	"left": {
+	  "label": "Let the Church pay",
+	  "outcome": "The Bishop begrudgingly dips into monastery reserves, swearing the heavens will remember your stinginess.",
+	  "effects": { "church": -15, "treasury": 5 }
+	},
+	"right": {
+	  "label": "Fund the repairs",
+	  "outcome": "Masons swarm the scaffolding within the week. Priests bless your reign from every pulpit in the capital.",
+	  "effects": { "church": 15, "treasury": -15 }
+	}
+  },
+  {
+	"id": "mutinous_barracks",
+	"speaker": "Lord Commander",
+	"text": "Soldiers in the eastern fort are refusing drills until their overdue rations arrive.",
+	"left": {
+	  "label": "Make an example of them",
+	  "outcome": "The ringleaders are flogged at dawn. Discipline returns instantly, though resentment festers behind closed doors.",
+	  "effects": { "army": 15, "crown": -15 }
+	},
+	"right": {
+	  "label": "Buy emergency supplies",
+	  "outcome": "Wagons of salted meat and ale roll into the fort. Morale recovers, though the quartermaster's ledger bleeds red.",
+	  "effects": { "army": 10, "treasury": -15, "crown": 5 }
+	}
+  },
+  {
+	"id": "royal_scandal",
+	"speaker": "Court Spymaster",
+	"text": "Rumors of a cousin's secret wedding threaten to embarrass the dynasty. The clergy offers to hush it up.",
+	"left": {
+	  "label": "Ignore the gossip",
+	  "outcome": "Ballads mocking the royal house echo through every market square for months.",
+	  "effects": { "crown": -20 }
+	},
+	"right": {
+	  "label": "Accept Church help",
+	  "outcome": "The rumors vanish overnight, though you now owe the High Bishop an unspoken political favor.",
+	  "effects": { "crown": 10, "church": 15, "treasury": -10 }
+	}
+  }
+]

@@ -1,0 +1,13 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Generated import/cache files
+*.uid
+*.import
+
+# Ziva agent addon (generated)
+/addons/ziva_agent/
+
+# Opencode session files
+/.opencode/
