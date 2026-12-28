@@ -41,7 +41,6 @@ func _ready() -> void:
 	# ---- Top bar ----
 	var top_bar: HBoxContainer = HBoxContainer.new()
 	top_bar.custom_minimum_size = Vector2(0, 80)
-	top_bar.separation = 16.0
 	root.add_child(top_bar)
 
 	var crown_row: Dictionary = _meter_row(top_bar, "Crown")
@@ -95,7 +94,6 @@ func _ready() -> void:
 	# ---- Action area (buttons centered horizontally) ----
 	var action_area: HBoxContainer = HBoxContainer.new()
 	action_area.custom_minimum_size = Vector2(0, 60)
-	action_area.separation = 24.0
 	root.add_child(action_area)
 
 	var spacer_left: Control = Control.new()
@@ -140,7 +138,6 @@ func _meter_row(parent: HBoxContainer, meter_name: String) -> Dictionary:
 	bar.min_value = 0.0
 	bar.max_value = 100.0
 	bar.value = 50.0
-	bar.show_value = 0
 	container.add_child(bar)
 
 	var value: Label = Label.new()
