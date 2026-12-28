@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="Moncardchy"
-run/main_scene="res://scenes/main.tscn"
+run/main_scene="uid://r4j2icoxgwgh"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+MusicPlayer="*uid://bl1v2uvqx5pg0"
 
 [display]
 
