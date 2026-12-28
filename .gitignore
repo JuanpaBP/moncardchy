@@ -11,3 +11,14 @@
 
 # Opencode session files
 /.opencode/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Export builds
+build/
+exports/
